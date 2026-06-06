@@ -1,0 +1,53 @@
+# Private files
+privateStuff.txt
+
+# Project documentation (keep private)
+PROJECT_PLAN.md
+SETUP_CHECKLIST.md
+
+# Excel templates & examples
+Expense Report - Niccum - Blank copy.xlsx
+
+# Receipt test images
+IMG_*.HEIC
+IMG_*.jpg
+IMG_*.jpeg
+IMG_*.png
+
+# Environment variables (never commit API keys!)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Firebase config files (download from console when needed)
+google-services.json
+GoogleService-Info.plist
+
+# Dependencies
+node_modules/
+
+# iOS
+ios/Pods/
+ios/build/
+ios/.xcode.env.local
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+
+# React Native
+.expo/
+.expo-shared/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
