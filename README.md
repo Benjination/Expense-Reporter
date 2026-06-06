@@ -20,7 +20,7 @@ ExpenseReporter is your personal expense tracking assistant that uses AI to read
 - Missing receipts = missing reimbursements
 
 **With ExpenseReporter:**
-- Take a photo, done in 3 seconds
+- Take a photo, done in seconds
 - AI reads everything automatically
 - Generates Excel reports with one tap
 - Email reports directly from the app
@@ -41,7 +41,7 @@ Our AI reads the receipt and extracts:
 - Individual items (if itemized)
 - Suggested expense category
 
-All in about 3 seconds.
+All in seconds, not minutes.
 
 ### 3. **Review & Edit**
 Check the extracted data. If anything looks wrong, just tap to edit. The AI is usually 95%+ accurate, but you're always in control.
@@ -121,16 +121,16 @@ Email the report directly to your accounting department, or share it however you
 ## Why Choose ExpenseReporter?
 
 ### **Fast**
-3 seconds to capture a receipt. 30 seconds to generate a weekly report. That's it.
+Capture receipts in seconds. Generate weekly reports with one tap.
 
 ### **Accurate**
-Our AI achieves 95%+ accuracy on receipts. You can always review and edit if needed.
+AI-powered receipt scanning designed for high accuracy. You can always review and edit if needed.
 
 ### **Secure**
 Your data is encrypted, backed up securely, and only accessible by you. We never share your information.
 
 ### **Affordable**
-Pay once or use the free tier. No monthly subscriptions. No hidden fees.
+Designed to be cost-effective for individuals and businesses. Pricing details to be announced.
 
 ### **Works Offline**
 Capture receipts anywhere. They'll sync automatically when you're back online.
@@ -142,64 +142,62 @@ If you can take a photo, you can use ExpenseReporter. No training required.
 
 ## Getting Started
 
-### 1. **Download the App**
-Available on iOS App Store and Google Play Store
+**[IN DEVELOPMENT]**
 
-### 2. **Set Up Your Profile**
-Add your name, employer, and preferences (takes 2 minutes)
+ExpenseReporter is currently under active development. Once available, the workflow will be:
 
-### 3. **Capture Your First Receipt**
-Point, shoot, done. Watch the AI work its magic.
-
-### 4. **Generate Your First Report**
-After a week of capturing receipts, tap "Generate Report" and see the Excel file appear instantly.
-
-### 5. **Submit & Get Reimbursed**
-Email your report to accounting. Sit back and wait for your reimbursement.
+1. **Download the App** - iOS and Android (TBD)
+2. **Set Up Your Profile** - Add your name, employer, and preferences
+3. **Capture Your First Receipt** - Point, shoot, done
+4. **Generate Your First Report** - Weekly Excel reports generated automatically
+5. **Submit & Get Reimbursed** - Email or share your report
 
 ---
 
 ## Pricing
 
-### **Free Tier**
-- 100 receipts per month
-- 1 employer
-- All core features included
-- Perfect for occasional users
+**[TBD]**
 
-### **Pro Tier** - $4.99/month
-- Unlimited receipts
-- Unlimited employers
-- Priority email support
-- Advanced reporting features
-- Team features (coming soon)
+Pricing structure is being finalized. Planned tiers:
 
-### **Business/Enterprise**
-Custom pricing for teams and organizations. Contact us for details.
+### **Personal Use**
+- Core features for individual users
+- Pricing and limits to be determined
+
+### **Professional**
+- Multi-employer support
+- Advanced features
+- Pricing to be determined
+
+### **Enterprise**
+- Team features and custom solutions
+- Contact: Benjination2@gmail.com
 
 ---
 
 ## Support
 
-**Need Help?**
-- Email: support@expensereporter.app
-- Help Center: [Coming Soon]
-- Live Chat: In-app support
+**Questions or Issues?**
 
-**Found a Bug?**
-Report issues in the app or email us. We respond within 24 hours.
+Email: Benjination2@gmail.com
+
+Planned support channels:
+- In-app bug reporting
+- Documentation and help resources
+- AI-powered chat assistance
 
 ---
 
 ## Privacy & Security
 
-- All data encrypted in transit and at rest
+**Core Principles:**
+- All data will be encrypted in transit and at rest
 - Secure cloud backup (optional)
-- Delete your data anytime
-- We never sell your information
-- GDPR & CCPA compliant
+- You can delete your data anytime
+- We will never sell your information
+- GDPR & CCPA compliance planned
 
-[Privacy Policy](https://expensereporter.app/privacy) | [Terms of Service](https://expensereporter.app/terms)
+*Privacy Policy and Terms of Service will be published prior to launch.*
 
 ---
 
@@ -224,10 +222,10 @@ A: Excel (.xlsx), CSV, and ZIP packages with all receipts included.
 A: Yes, everything is backed up securely to the cloud. You can also export your data anytime.
 
 **Q: Can I use this for multiple companies?**  
-A: Yes! You can add unlimited employers in the Pro tier.
+A: Yes! Multi-employer support is a core feature.
 
 **Q: Does this integrate with accounting software?**  
-A: CSV export works with QuickBooks, Xero, and most accounting software. Direct integrations coming soon.
+A: CSV export will work with QuickBooks, Xero, and most accounting software. Direct integrations are on the roadmap.
 
 ---
 
@@ -242,7 +240,7 @@ A: CSV export works with QuickBooks, Xero, and most accounting software. Direct 
 - Split expenses for shared costs
 - Submission reminders and notifications
 
-Want a feature? Let us know! Email suggestions@expensereporter.app
+Want a feature? Email: Benjination2@gmail.com
 
 ---
 
@@ -254,13 +252,14 @@ Made with love by a team that travels too much and has seen way too many crumple
 
 ---
 
-## Download Now
+## Development Status
 
-**iOS**: [App Store Link - Coming Soon]  
-**Android**: [Google Play Link - Coming Soon]
+**Currently in Development**
+
+ExpenseReporter is under active development. App store releases will be announced once available.
 
 ---
 
-**Stop wasting time on expense reports. Start using ExpenseReporter today.**
+**An expense reporting tool built for people who hate manual data entry.**
 
-*Version 1.0 • Last Updated: June 2026*
+*Pre-release Documentation • Last Updated: June 2026*
